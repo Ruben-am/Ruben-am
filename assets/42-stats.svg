@@ -163,14 +163,14 @@
     data-testid="separator-header"
   />
 
-  <g data-testid="intra-level">
+  <g data-testid="intra-">
 
     <text
       x="25"
       y="77"
       class="stat bold stagger"
       style="animation-delay: 450ms"
-      data-testid="intra-level-label"
+      data-testid="intra--label"
     >INTRA LEVEL</text>
 
     <text
@@ -179,7 +179,7 @@
       class="stat bold stagger"
       style="animation-delay: 600ms"
       data-testid="intra-level-value"
-    >Level 2 - 67%</text>
+    >Level 2 - 71%</text>
 
   </g>
 
@@ -209,7 +209,7 @@
       class="stat bold stagger"
       style="animation-delay: 900ms"
       data-testid="current-project-value"
-    >Python module 01</text>
+    >Python module 03</text>
 
   </g>
 
